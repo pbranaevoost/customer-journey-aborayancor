@@ -15,7 +15,6 @@
         }
         .container { max-width: 1200px; margin: 0 auto; }
         
-        /* Header */
         .header {
             text-align: center;
             margin-bottom: 30px;
@@ -42,7 +41,6 @@
             font-weight: 600;
         }
         
-        /* Entry Points Row */
         .entry-row {
             display: flex;
             justify-content: center;
@@ -59,9 +57,19 @@
         }
         .entry-box h4 { font-size: 0.85rem; margin-bottom: 4px; }
         .entry-box p { font-size: 0.7rem; opacity: 0.8; }
-        
-        .entry-box.chatbot { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
-        .entry-box.voicebot { background: linear-gradient(135deg, #ec4899, #be185d); }
+        .entry-box.agentes { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+        .entry-box .sub-items {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 6px;
+        }
+        .entry-box .sub-item {
+            background: rgba(255,255,255,0.15);
+            padding: 3px 8px;
+            border-radius: 10px;
+            font-size: 0.65rem;
+        }
         
         .alert-badge {
             text-align: center;
@@ -77,7 +85,6 @@
             color: #c4b5fd;
         }
         
-        /* Arrow down */
         .arrow-down {
             text-align: center;
             font-size: 1.5rem;
@@ -85,7 +92,6 @@
             margin: 15px 0;
         }
         
-        /* Main Journey Grid */
         .journey-grid {
             display: grid;
             grid-template-columns: 1fr 2fr 1fr;
@@ -93,7 +99,6 @@
             margin-top: 20px;
         }
         
-        /* Column Headers */
         .col-header {
             padding: 12px 20px;
             text-align: center;
@@ -122,12 +127,11 @@
             color: #fcd34d;
         }
         .col-comercial { 
-            background: rgba(34,197,94,0.2); 
-            border-color: #22c55e;
-            color: #86efac;
+            background: rgba(6,182,212,0.2); 
+            border-color: #06b6d4;
+            color: #67e8f9;
         }
         
-        /* Stage Rows */
         .stage-row {
             display: contents;
         }
@@ -140,7 +144,6 @@
             justify-content: center;
         }
         
-        /* Funnel Column */
         .funnel-cell {
             background: rgba(99,102,241,0.05);
             border-right: 1px solid rgba(255,255,255,0.1);
@@ -157,17 +160,7 @@
         
         .funnel-box h3 { font-size: 1.1rem; margin-bottom: 6px; }
         .funnel-box p { font-size: 0.75rem; opacity: 0.85; }
-        .kpi-badge {
-            display: inline-block;
-            background: rgba(0,0,0,0.3);
-            padding: 4px 10px;
-            border-radius: 12px;
-            font-size: 0.7rem;
-            margin-top: 8px;
-        }
-        .kpi-badge span { color: #4ade80; font-weight: 700; }
         
-        /* Automation Column */
         .automation-cell {
             background: rgba(245,158,11,0.05);
             border-right: 1px solid rgba(255,255,255,0.1);
@@ -200,15 +193,26 @@
             color: rgba(255,255,255,0.8);
             font-size: 0.7rem;
         }
+        .rescue-step .context {
+            display: block;
+            font-size: 0.6rem;
+            color: rgba(255,255,255,0.5);
+            margin-top: 3px;
+            font-style: italic;
+        }
         .flow-arrow {
             color: #f59e0b;
             font-size: 1rem;
         }
-        .rescue-step.immediate {
+        .rescue-step.contacto {
             background: rgba(34,197,94,0.3);
             border-color: rgba(34,197,94,0.5);
         }
-        .rescue-step.immediate .day { color: #4ade80; }
+        .rescue-step.contacto .day { color: #4ade80; }
+        .rescue-step.rescate {
+            background: rgba(245,158,11,0.2);
+            border-color: rgba(245,158,11,0.4);
+        }
         .rescue-step.cita {
             background: rgba(6,182,212,0.3);
             border-color: rgba(6,182,212,0.5);
@@ -223,7 +227,6 @@
             color: #fca5a5;
         }
         
-        /* Origin-based rescue */
         .rescue-by-origin {
             display: flex;
             flex-direction: column;
@@ -260,7 +263,6 @@
             font-style: italic;
         }
         
-        /* Select flows */
         .select-flows {
             display: flex;
             flex-direction: column;
@@ -290,19 +292,18 @@
             color: rgba(255,255,255,0.8);
         }
         
-        /* Comercial Column */
         .comercial-cell {
-            background: rgba(34,197,94,0.05);
+            background: rgba(6,182,212,0.05);
         }
         .comercial-box {
-            background: linear-gradient(135deg, rgba(34,197,94,0.3), rgba(22,163,74,0.2));
-            border: 2px solid #22c55e;
+            background: linear-gradient(135deg, rgba(6,182,212,0.3), rgba(8,145,178,0.2));
+            border: 2px solid #06b6d4;
             padding: 15px;
             border-radius: 12px;
             text-align: center;
         }
         .comercial-box h4 {
-            color: #4ade80;
+            color: #22d3ee;
             font-size: 0.85rem;
             margin-bottom: 6px;
         }
@@ -312,7 +313,7 @@
         }
         .trigger-tag {
             display: inline-block;
-            background: #22c55e;
+            background: #06b6d4;
             color: #000;
             padding: 3px 8px;
             border-radius: 10px;
@@ -333,58 +334,101 @@
             text-align: left;
         }
         
-        /* HQL Direct Path */
+        .criterio-badge {
+            display: inline-block;
+            background: rgba(251,191,36,0.2);
+            border: 1px solid rgba(251,191,36,0.4);
+            color: #fcd34d;
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 0.65rem;
+            margin-bottom: 8px;
+        }
+        
         .hql-section {
             margin-top: 30px;
-            background: linear-gradient(90deg, rgba(34,197,94,0.1), rgba(34,197,94,0.2), rgba(34,197,94,0.1));
-            border: 2px solid #22c55e;
+            background: linear-gradient(90deg, rgba(236,72,153,0.1), rgba(236,72,153,0.2), rgba(236,72,153,0.1));
+            border: 3px solid #ec4899;
             border-radius: 16px;
             padding: 25px;
             text-align: center;
         }
         .hql-section h3 {
-            color: #4ade80;
-            margin-bottom: 15px;
+            color: #f472b6;
+            margin-bottom: 8px;
             font-size: 1.1rem;
         }
-        .hql-flow {
+        .hql-mandatory {
+            background: #ec4899;
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .hql-triggers {
             display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 15px;
             flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 15px;
         }
-        .hql-item {
-            background: rgba(0,0,0,0.3);
-            padding: 12px 20px;
+        .hql-trigger-item {
+            background: rgba(236,72,153,0.2);
+            border: 1px solid rgba(236,72,153,0.4);
+            padding: 10px 16px;
             border-radius: 10px;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
+            color: #f9a8d4;
         }
-        .hql-arrow {
-            color: #4ade80;
-            font-size: 1.5rem;
+        .hql-trigger-item strong {
+            color: #f472b6;
         }
         .hql-result {
-            background: #22c55e;
-            color: #000;
+            background: #ec4899;
+            color: #fff;
             padding: 12px 25px;
             border-radius: 10px;
             font-weight: 700;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .hql-notification {
+            margin-top: 15px;
+            padding: 10px 15px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 8px;
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.8);
+        }
+        .hql-notification strong {
+            color: #f472b6;
         }
         
-        /* Triggers urgencia */
         .urgency-section {
             margin-top: 25px;
-            background: rgba(239,68,68,0.1);
-            border: 1px solid rgba(239,68,68,0.3);
+            background: rgba(34,197,94,0.1);
+            border: 2px solid #22c55e;
             border-radius: 12px;
             padding: 20px;
         }
         .urgency-section h4 {
-            color: #f87171;
+            color: #4ade80;
             font-size: 0.9rem;
             margin-bottom: 12px;
             text-align: center;
+        }
+        .urgency-mandatory {
+            background: #22c55e;
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-left: 8px;
         }
         .urgency-triggers {
             display: flex;
@@ -393,38 +437,52 @@
             gap: 8px;
         }
         .urgency-tag {
-            background: rgba(239,68,68,0.2);
-            border: 1px solid rgba(239,68,68,0.4);
+            background: rgba(34,197,94,0.2);
+            border: 1px solid rgba(34,197,94,0.4);
             padding: 5px 12px;
             border-radius: 15px;
             font-size: 0.7rem;
+            color: #86efac;
         }
         .urgency-result {
             text-align: center;
             margin-top: 12px;
             padding-top: 12px;
-            border-top: 1px dashed rgba(239,68,68,0.3);
+            border-top: 1px dashed rgba(34,197,94,0.3);
         }
         .urgency-result span {
-            background: #dc2626;
+            background: #22c55e;
+            color: #000;
             padding: 6px 15px;
             border-radius: 20px;
             font-size: 0.8rem;
             font-weight: 600;
         }
+        .urgency-notification {
+            margin-top: 12px;
+            font-size: 0.7rem;
+            color: rgba(255,255,255,0.7);
+        }
+        .urgency-notification strong {
+            color: #4ade80;
+        }
         
-        /* Footer Alert */
         .footer-alert {
             margin-top: 30px;
             background: linear-gradient(90deg, #dc2626, #b91c1c);
-            padding: 15px 25px;
+            padding: 20px 25px;
             border-radius: 10px;
             text-align: center;
         }
-        .footer-alert h4 { font-size: 1rem; margin-bottom: 5px; }
-        .footer-alert p { font-size: 0.85rem; opacity: 0.9; }
+        .footer-alert h4 { font-size: 1rem; margin-bottom: 8px; }
+        .footer-alert p { font-size: 0.8rem; opacity: 0.9; line-height: 1.5; }
+        .footer-alert .highlight {
+            background: rgba(255,255,255,0.2);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
         
-        /* Legend */
         .legend {
             display: flex;
             justify-content: center;
@@ -448,7 +506,29 @@
         }
         .dot-funnel { background: #6366f1; }
         .dot-auto { background: #f59e0b; }
-        .dot-comercial { background: #22c55e; }
+        .dot-comercial-criterio { background: #06b6d4; }
+        .dot-comercial-obligatorio { background: #ec4899; }
+        .dot-triggers { background: #22c55e; }
+        
+        .derivacion-note {
+            margin-top: 8px;
+            padding: 8px 12px;
+            background: rgba(59,130,246,0.15);
+            border: 1px dashed rgba(59,130,246,0.4);
+            border-radius: 8px;
+            font-size: 0.65rem;
+            color: #93c5fd;
+        }
+        
+        .automation-context {
+            font-size: 0.65rem;
+            color: rgba(255,255,255,0.6);
+            margin-top: 8px;
+            padding: 6px 10px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 6px;
+            font-style: italic;
+        }
         
         @media (max-width: 900px) {
             .journey-grid {
@@ -462,18 +542,16 @@
 </head>
 <body>
     <div class="container">
-        <!-- Header -->
         <div class="header">
             <h1>CUSTOMER JOURNEY · ABORA & ANCOR</h1>
             <div class="header-badges">
                 <span class="badge critical">⏱ 60 DÍAS</span>
                 <span class="badge">No Exclusiva</span>
                 <span class="badge">🌐 EN | FR | DE | IT</span>
-                <span class="badge">🎯 Agendar Cita</span>
+                <span class="badge">🎯 Agendar Cita Física en Tenerife</span>
             </div>
         </div>
         
-        <!-- Entry Points -->
         <div class="entry-row">
             <div class="entry-box">
                 <h4>💰 PAID ADS</h4>
@@ -483,36 +561,33 @@
                 <h4>📂 DIRECTORIOS</h4>
                 <p>Portales → Email → Web</p>
             </div>
-            <div class="entry-box chatbot">
-                <h4>🤖 CHATBOT</h4>
-                <p>Web/RRSS → Deriva a Web</p>
-            </div>
-            <div class="entry-box voicebot">
-                <h4>📞 VOICE BOT</h4>
-                <p>Llamadas → Deriva a Web</p>
+            <div class="entry-box agentes">
+                <h4>🤖 AGENTES IA</h4>
+                <p>Deriva a Web + Alerta BBDD</p>
+                <div class="sub-items">
+                    <span class="sub-item">💬 Chatbot</span>
+                    <span class="sub-item">📞 Voice Bot</span>
+                </div>
             </div>
         </div>
         <div class="alert-badge">
-            <span>⚡ Chatbot & Voice Bot generan alertas en BBDD → Comercial puede impactar directamente</span>
+            <span>⚡ Agentes IA generan alertas en BBDD → Comercial puede impactar directamente</span>
         </div>
         
         <div class="arrow-down">▼</div>
         
-        <!-- Main Journey Grid -->
         <div class="journey-grid">
-            <!-- Headers -->
             <div class="col-header col-funnel">📊 FUNNEL</div>
-            <div class="col-header col-automation">🔄 MKT AUTOMATION (Rescates)
-                <div class="automation-desc">Si no avanzan, se les impacta automáticamente:<br><b>Rescate 1-2:</b> Envío a web para completar funnel · <b>Rescate 3:</b> Solicitud directa de cita</div>
+            <div class="col-header col-automation">🔄 MKT AUTOMATION
+                <div class="automation-desc"><b>Contacto:</b> Emails de respuesta/bienvenida · <b>Rescate:</b> Si no avanzan en el funnel</div>
             </div>
-            <div class="col-header col-comercial">👤 COMERCIAL</div>
+            <div class="col-header col-comercial">👤 COMERCIAL <span style="font-size:0.65rem;opacity:0.8">(A criterio)</span></div>
             
             <!-- ENGAGE Row -->
             <div class="stage-cell funnel-cell">
                 <div class="funnel-box engage">
                     <h3>ENGAGE</h3>
                     <p>Cualificación inicial · LMP</p>
-                    <div class="kpi-badge">→ Pulse: <span>55%</span></div>
                 </div>
             </div>
             <div class="stage-cell automation-cell">
@@ -520,35 +595,45 @@
                     <div class="origin-row">
                         <span class="origin-label directorios">📂 Directorios</span>
                         <div class="rescue-flow">
-                            <div class="rescue-step immediate">
+                            <div class="rescue-step contacto">
                                 <span class="day">Inmediato</span>
-                                <span class="action">📧 Email → Web</span>
+                                <span class="action">📧 Email contacto</span>
+                                <span class="context">✉️ CONTACTO - Solicitud Idealista</span>
                             </div>
                             <span class="flow-arrow">→</span>
-                            <div class="rescue-step">
-                                <span class="day">D+3</span>
+                            <div class="rescue-step contacto">
+                                <span class="day">+48h</span>
+                                <span class="action">📧 Email contacto 2</span>
+                                <span class="context">✉️ CONTACTO - Seguimiento Idealista</span>
+                            </div>
+                            <span class="flow-arrow">→</span>
+                            <div class="rescue-step rescate">
+                                <span class="day">+72h</span>
                                 <span class="action">💬 WhatsApp → Web</span>
+                                <span class="context">🔄 RESCATE - No avanza en web</span>
                             </div>
                             <span class="flow-arrow">→</span>
                             <div class="rescue-end">Sin respuesta</div>
                         </div>
                     </div>
                     <div class="origin-row no-rescue">
-                        <span class="origin-label paid">💰 Paid / 🤖 Bots</span>
+                        <span class="origin-label paid">💰 Paid / 🤖 Agentes</span>
                         <div class="no-rescue-msg">Sin datos de contacto hasta completar formulario</div>
                     </div>
                 </div>
             </div>
             <div class="stage-cell comercial-cell">
                 <div class="comercial-box">
-                    <h4>ENTRA COMERCIAL</h4>
-                    <p>Solo Directorios: contacto directo</p>
-                    <span class="trigger-tag">24h</span>
+                    <span class="criterio-badge">📊 A CRITERIO: Lead cualificado o bajo volumen</span>
+                    <h4>INTERVENCIÓN COMERCIAL</h4>
+                    <p>Solo Directorios: contacto directo posible</p>
                     <div class="comercial-tips">
                         <span><strong>📞 Llamada rápida de verificación</strong></span>
                         <span>💬 "He visto tu solicitud en el portal inmobiliario y te ayudo personalmente."</span>
                         <span>🎯 Objetivo: validar intención y desbloquear la motivación/condicionante</span>
-                        <span>🏠 Ofrecer otros proyectos si no encaja</span>
+                    </div>
+                    <div class="derivacion-note">
+                        📋 <strong>Si no encaja con Abora/Ancor:</strong> Valorar incluir en BBDD para futura derivación a otros proyectos Life in Costa
                     </div>
                 </div>
             </div>
@@ -558,29 +643,32 @@
                 <div class="funnel-box pulse">
                     <h3>PULSE</h3>
                     <p>Profundización · Interés</p>
-                    <div class="kpi-badge">→ Select: <span>40%</span></div>
                 </div>
             </div>
             <div class="stage-cell automation-cell">
                 <div class="rescue-flow">
-                    <div class="rescue-step immediate">
+                    <div class="rescue-step contacto">
                         <span class="day">Inmediato</span>
                         <span class="action">📧 Email bienvenida</span>
+                        <span class="context">✉️ CONTACTO - Registro web + preferencias</span>
                     </div>
                     <span class="flow-arrow">→</span>
-                    <div class="rescue-step">
-                        <span class="day">D+3</span>
+                    <div class="rescue-step rescate">
+                        <span class="day">+3 días</span>
                         <span class="action">📧 Email → Web</span>
+                        <span class="context">🔄 RESCATE</span>
                     </div>
                     <span class="flow-arrow">→</span>
-                    <div class="rescue-step">
-                        <span class="day">D+6</span>
+                    <div class="rescue-step rescate">
+                        <span class="day">+6 días</span>
                         <span class="action">💬 WhatsApp → Web</span>
+                        <span class="context">🔄 RESCATE</span>
                     </div>
                     <span class="flow-arrow">→</span>
                     <div class="rescue-step cita">
-                        <span class="day">D+9</span>
+                        <span class="day">+9 días</span>
                         <span class="action">💬 Solicita cita</span>
+                        <span class="context">🔄 RESCATE final</span>
                     </div>
                     <span class="flow-arrow">→</span>
                     <div class="rescue-end">Sin respuesta</div>
@@ -588,15 +676,18 @@
             </div>
             <div class="stage-cell comercial-cell">
                 <div class="comercial-box">
-                    <h4>ENTRA COMERCIAL</h4>
+                    <span class="criterio-badge">📊 A CRITERIO: Lead cualificado o bajo volumen</span>
+                    <h4>INTERVENCIÓN COMERCIAL</h4>
                     <p>Rescates agotados sin avance</p>
-                    <span class="trigger-tag">D+12</span>
                     <div class="comercial-tips">
                         <span><strong>📞 Llamada consultiva</strong></span>
                         <span>❓ Pregunta clave: "¿Hay algo que no has encontrado o te gustaría ver en más detalle?"</span>
                         <span>🎯 Revela objeción oculta o falta de información</span>
+                        <span>🔍 <strong>Averiguar motivo de descarte</strong> si no hay interés</span>
                         <span>⚡ Recalcar: Si completa configuración podrá reservar cita personalizada</span>
-                        <span>🏠 Ofrecer otros proyectos si no encaja</span>
+                    </div>
+                    <div class="derivacion-note">
+                        📋 <strong>Si no encaja con Abora/Ancor:</strong> Valorar incluir en BBDD para futura derivación a otros proyectos Life in Costa
                     </div>
                 </div>
             </div>
@@ -606,31 +697,33 @@
                 <div class="funnel-box select">
                     <h3>SELECT</h3>
                     <p>Configuración · Agendar cita</p>
-                    <div class="kpi-badge">Cita: <span>40%</span></div>
                 </div>
             </div>
             <div class="stage-cell automation-cell">
                 <div class="select-flows">
                     <div class="select-flow-item success">
                         <span class="flow-label">✅ Completa + Cita</span>
-                        <span class="flow-desc">📧 Email confirmación + 🔔 Notificación BBDD</span>
+                        <span class="flow-desc">📧 Email confirmación (🔔 NOTIFICACIÓN - no es rescate) + Alerta BBDD</span>
                     </div>
                     <div class="select-flow-item rescue">
-                        <span class="flow-label">⏳ No completa</span>
+                        <span class="flow-label">⏳ No completa configuración → RESCATES por no avanzar</span>
                         <div class="rescue-flow">
-                            <div class="rescue-step">
-                                <span class="day">D+2</span>
+                            <div class="rescue-step rescate">
+                                <span class="day">+2 días</span>
                                 <span class="action">📧 Email → Web</span>
+                                <span class="context">🔄 RESCATE</span>
                             </div>
                             <span class="flow-arrow">→</span>
-                            <div class="rescue-step">
-                                <span class="day">D+4</span>
+                            <div class="rescue-step rescate">
+                                <span class="day">+4 días</span>
                                 <span class="action">💬 WhatsApp → Web</span>
+                                <span class="context">🔄 RESCATE</span>
                             </div>
                             <span class="flow-arrow">→</span>
                             <div class="rescue-step cita">
-                                <span class="day">D+6</span>
+                                <span class="day">+6 días</span>
                                 <span class="action">💬 Solicita cita</span>
+                                <span class="context">🔄 RESCATE final</span>
                             </div>
                             <span class="flow-arrow">→</span>
                             <div class="rescue-end">Sin respuesta</div>
@@ -640,17 +733,18 @@
             </div>
             <div class="stage-cell comercial-cell">
                 <div class="comercial-box">
-                    <h4>ENTRA COMERCIAL</h4>
+                    <span class="criterio-badge">📊 A CRITERIO: Lead cualificado o bajo volumen</span>
+                    <h4>INTERVENCIÓN COMERCIAL</h4>
                     <p>Rescates agotados sin avance</p>
-                    <span class="trigger-tag">D+8</span>
                     <div class="comercial-tips">
                         <span><strong>📞 Llamada directa con pasos del configurador claros</strong></span>
                         <span>✅ Tener claras las preguntas/respuestas del configurador</span>
-                        <span>❓ Preguntar qué le ha frenado a no completar o si tiene alguna duda</span>
+                        <span>❓ <strong>Preguntar qué duda le plantea o por qué abandona la configuración</strong></span>
                         <span>🤝 Acompañarle en el proceso para finalizar la configuración</span>
                         <span>📝 Si no se arregla: hacer preguntas por llamada y rellenar manualmente</span>
-                        <span><strong>⚡ Escalado si muestra cualquier interés:</strong></span>
-                        <span>→ Si contesta aunque sea brevemente: clasificar HQL y marcar "contacto 24-48h"</span>
+                    </div>
+                    <div class="derivacion-note">
+                        📋 <strong>Si no encaja con Abora/Ancor:</strong> Valorar incluir en BBDD para futura derivación a otros proyectos Life in Costa
                     </div>
                 </div>
             </div>
@@ -658,21 +752,22 @@
         
         <!-- HQL Direct Path -->
         <div class="hql-section">
-            <h3>⚡ CAMINO DIRECTO → HQL (Hipercualificado)</h3>
-            <div class="hql-flow">
-                <div class="hql-item">Interés confirmado</div>
-                <span class="hql-arrow">+</span>
-                <div class="hql-item">Config completada</div>
-                <span class="hql-arrow">+</span>
-                <div class="hql-item">Solicita cita/agente</div>
-                <span class="hql-arrow">→</span>
-                <div class="hql-result">COMERCIAL INMEDIATO (24-48h)</div>
+            <h3>⚡ ENTRADA DIRECTA A COMERCIAL</h3>
+            <span class="hql-mandatory">🔒 OBLIGATORIO - Contactar en 24-48h</span>
+            <div class="hql-triggers">
+                <div class="hql-trigger-item"><strong>🎯 Completa configuración</strong><br>Finaliza config (falta agendar cita)</div>
+                <div class="hql-trigger-item"><strong>📅 Solicita cita</strong><br>Completa proceso + agenda visita</div>
+                <div class="hql-trigger-item"><strong>⚡ Trigger de alta intención</strong><br>Ver lista de triggers abajo</div>
+            </div>
+            <div class="hql-result">→ COMERCIAL EN 24-48h</div>
+            <div class="hql-notification">
+                <strong>📢 ¿Cómo se avisa?</strong> Notificación automática en BBDD + Email al comercial asignado con datos del lead y configuración completada
             </div>
         </div>
         
         <!-- Urgency Triggers -->
         <div class="urgency-section">
-            <h4>🚨 TRIGGERS DE URGENCIA → Escalado Inmediato a Comercial</h4>
+            <h4>🚀 TRIGGERS DE ALTA INTENCIÓN<span class="urgency-mandatory">🔒 OBLIGATORIO</span></h4>
             <div class="urgency-triggers">
                 <span class="urgency-tag">"Quiero hablar con alguien"</span>
                 <span class="urgency-tag">Solicita llamada</span>
@@ -682,16 +777,29 @@
                 <span class="urgency-tag">Consulta financiación</span>
                 <span class="urgency-tag">Visita presencial</span>
                 <span class="urgency-tag">Compara promociones</span>
+                <span class="urgency-tag">Pregunta disponibilidad</span>
+                <span class="urgency-tag">Consulta precios concretos</span>
+                <span class="urgency-tag">Menciona presupuesto</span>
+                <span class="urgency-tag">Pregunta plazos de entrega</span>
+                <span class="urgency-tag">Solicita planos/documentación</span>
+                <span class="urgency-tag">Interés en reserva</span>
             </div>
             <div class="urgency-result">
-                <span>→ COMERCIAL EN 4-6h</span>
+                <span>→ COMERCIAL EN 24-48h</span>
+            </div>
+            <div class="urgency-notification">
+                <strong>📢 ¿Cómo se avisa?</strong> Alerta inmediata en BBDD + Notificación push/email al comercial con contexto del trigger detectado
             </div>
         </div>
         
         <!-- Footer Alert -->
         <div class="footer-alert">
             <h4>⚠️ LÍMITE ABSOLUTO: 60 DÍAS</h4>
-            <p>Todos los leads deben ser procesados y devueltos a Metrovacesa antes de cumplir 60 días</p>
+            <p>
+                <strong>Objetivo:</strong> Cualificar el lead, avanzar conversación y <span class="highlight">agendar CITA FÍSICA en Tenerife</span><br><br>
+                Una vez confirmada la cita física en Tenerife → <strong>Devolver lead a Metrovacesa</strong><br>
+                <span style="opacity:0.8;font-size:0.75rem">Tenemos 60 días máximo para completar este proceso de cualificación</span>
+            </p>
         </div>
         
         <!-- Legend -->
@@ -702,11 +810,19 @@
             </div>
             <div class="legend-item">
                 <span class="legend-dot dot-auto"></span>
-                <span>Rescates MKT Automation</span>
+                <span>MKT Automation</span>
             </div>
             <div class="legend-item">
-                <span class="legend-dot dot-comercial"></span>
-                <span>Entrada Comercial</span>
+                <span class="legend-dot dot-comercial-criterio"></span>
+                <span>Comercial a criterio</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-dot dot-comercial-obligatorio"></span>
+                <span>Comercial OBLIGATORIO</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-dot dot-triggers"></span>
+                <span>Triggers alta intención</span>
             </div>
         </div>
     </div>
